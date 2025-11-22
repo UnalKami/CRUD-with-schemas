@@ -1,0 +1,6 @@
+@adonet_HostAddress = http://localhost:5038
+
+GET {{adonet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
